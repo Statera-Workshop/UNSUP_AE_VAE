@@ -1,0 +1,16 @@
+{
+ "name": "unsup_vae",
+ "group": "UNSUP",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "probe top1",
+ "value": 0.7146,
+ "chance": 0.6282,
+ "first10_loss": 440.40742,
+ "last10_loss": 141.08018,
+ "gpu_h": 0.007,
+ "gpu": "1",
+ "date": "2026-12-14 15:40",
+ "notes": "latent 64; steps 4000"
+}
